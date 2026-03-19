@@ -1,0 +1,6 @@
+{
+  "title": "Retail Product Cost Prediction",
+  "summary": "Predicts retail product cost from store and product features using tuned XGBoost, LightGBM, and CatBoost models with a stacking ensemble, achieving ~0.297 RMSLE via 5-fold cross-validation. Includes data augmentation by merging the competition dataset with its source, and engineered interaction features such as children-per-sqft density ratios and store amenity scores.",
+  "tags": ["python", "machine-learning", "ensemble", "lightgbm", "catboost", "xgboost", "scikit-learn", "pandas", "jupyter", "kaggle", "regression", "feature-engineering"],
+  "demo": null
+}

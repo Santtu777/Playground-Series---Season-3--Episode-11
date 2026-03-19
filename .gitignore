@@ -1,0 +1,19 @@
+# Data files (download from Kaggle competition page)
+train.csv
+test.csv
+train_dataset.csv
+final.csv
+
+# CatBoost training artifacts
+catboost_info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
